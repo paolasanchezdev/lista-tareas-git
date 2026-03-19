@@ -1,0 +1,17 @@
+body {
+    font-family: Tahoma, sans-serif;
+    text-align: center;
+    background-color: #fafafa;
+}
+
+h1 {
+    color: #444;
+}
+
+button {
+    padding: 10px;
+    background-color: #ff7043;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

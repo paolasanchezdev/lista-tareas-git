@@ -5,8 +5,11 @@ function agregarTarea() {
     if (input.value !== "") {
         const li = document.createElement("li");
         li.textContent = input.value;
-        lista.appendChild(li);
+         li.onclick = function() {
+            li.remove();
+        };
 
+        lista.appendChild(li);
         input.value = "";
     }
 }

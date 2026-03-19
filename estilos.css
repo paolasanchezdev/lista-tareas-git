@@ -14,4 +14,13 @@ button {
     color: white;
     border: none;
     cursor: pointer;
+} 
+
+input {
+    padding: 8px;
+    width: 200px;
+}
+
+li {
+    margin-top: 10px;
 }
